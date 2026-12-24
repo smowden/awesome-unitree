@@ -60,6 +60,7 @@ Tools for controlling Air / Basic / Pro units over Wi-Fi WebRTC (or visualizing/
 - [wso2-incubator/unitree-go2-realtime-agent](https://github.com/wso2-incubator/unitree-go2-realtime-agent) - Real-time voice AI agent for Unitree Go2 EDU combining OpenAI Realtime API and SDK2.
 - [grasp-lyrl/unitree_go2w_agent_sdk](https://github.com/grasp-lyrl/unitree_go2w_agent_sdk) - Agent-friendly unified perception, planning, and control SDK for the wheeled Unitree Go2W.
 - [maxhawksby/go2-fusion](https://github.com/maxhawksby/go2-fusion) - Go2 ROS 2 stack fusing `go2_ros2_sdk` with LLM-guided ROS 2 navigation.
+- [Orboh/Fleetseek](https://github.com/Orboh/Fleetseek) - Self-hosted skill and debug experience sharing platform for Unitree G1 agents with `pgvector` search and LeRobot / Hugging Face Hub sync.
 
 ## Unitree G1 Humanoid (WBC, RL, Teleop & SLAM)
 
@@ -74,13 +75,18 @@ Tools for controlling Air / Basic / Pro units over Wi-Fi WebRTC (or visualizing/
 - [mujocolab/g1_spinkick_example](https://github.com/mujocolab/g1_spinkick_example) - Example `mjlab` pipeline training a Unitree G1 double spin kick.
 - [jiachengliu3/OpenWBC](https://github.com/jiachengliu3/OpenWBC) - VR-based whole-body teleoperation and VLA data collection system for Unitree G1.
 - [AgentExams/OlympicBench](https://github.com/AgentExams/OlympicBench) - 19-event MuJoCo benchmark suite for evaluating Unitree G1 humanoid agents against human world records.
+- [kobakaku/humanoid-hack-tokyo-3-sorting](https://github.com/kobakaku/humanoid-hack-tokyo-3-sorting) - Physical Unitree G1 + Dex1-1 bin-sorting pipeline (Claude VLM, SAM3, GraspGenX, cuRobo, browser `viser` teleop) with Orin NX, Jetson Thor, `rt/arm_sdk`, and WCH `ch343` gripper setup runbooks.
+- [KAENZAN/g1-box-label-check](https://github.com/KAENZAN/g1-box-label-check) - Simulation-trained X-VLA-0.9B fingertip box-rotation policy, TensorRT Jetson Orin deployment (83 ms/step, 250 Hz DDS), RapidOCR pipeline, and exact-mesh G1 torso self-collision auditor.
+- [team-WAZA/g1-teleop-console](https://github.com/team-WAZA/g1-teleop-console) - Browser launcher, state-watchdog safety patches, loopback mock G1, `AGENTS.md`, and multi-ID (`0-14`) RS-485 hand server for Quest 3 + `xr_teleoperate` on Unitree G1 with Dex1-1 grippers.
+- [Orboh/TWIST2-G1](https://github.com/Orboh/TWIST2-G1) - Onboard Jetson Orin NX teleoperation stack for Unitree G1 pairing Amazing Hand control, Kondo B3M neck servos, and ZED Mini to Pico Ultra video streaming.
+- [GAI-313/humanoid_hackathon_env](https://github.com/GAI-313/humanoid_hackathon_env) - Cross-platform (`linux-64`, `osx-arm64`, `osx-64`, `win-64`) one-command `pixi` environment for `unitree_sdk2_python` pinning prebuilt `cyclonedds==0.10.2` on Python 3.10 for G1 and R1 hardware.
 
 ## Unitree R1 Humanoid
 
 - [cooplabs/spur](https://github.com/cooplabs/spur) - Open-source C++ real-time controller, ~10ms hot-standby safety guard, and system-identified MuJoCo simulator for Unitree R1 with dual Dex3-1 hands.
 - [Syszhao/Unitree_R1_WALK](https://github.com/Syszhao/Unitree_R1_WALK) - R1 walking policy trained with `unitree_rl_lab`.
 - [lizuju/unitree-r1-a7-linker-o6](https://github.com/lizuju/unitree-r1-a7-linker-o6) - Unofficial Unitree R1-A7 and Linker Hand O6 integration for Isaac Lab and XR teleoperation.
-- *Also see cross-model R1 tools above:* `unitreerobotics/unitree_robotskills`, `legion1581/unitree_webrtc_connect`, `legion1581/unitree_ui`, `Black-AI-Inc/robotune`, and `Proptonomy/unitree-r1-ai`.
+- *Also see cross-model R1 tools above:* `unitreerobotics/unitree_robotskills`, `legion1581/unitree_webrtc_connect`, `legion1581/unitree_ui`, `Black-AI-Inc/robotune`, `Proptonomy/unitree-r1-ai`, and `GAI-313/humanoid_hackathon_env`.
 
 ## Unitree Go2 & Go2W Quadrupeds (ROS 2 & SLAM)
 
@@ -102,12 +108,14 @@ Tools for controlling Air / Basic / Pro units over Wi-Fi WebRTC (or visualizing/
 - [nvidia/agile_wbc_unitree_h2](https://huggingface.co/nvidia/agile_wbc_unitree_h2) - NVIDIA agile whole-body control checkpoint for Unitree H2.
 - [unitreerobotics/unitree_sim_isaaclab_usds](https://huggingface.co/datasets/unitreerobotics/unitree_sim_isaaclab_usds) - Official USD scene and robot assets for `unitree_sim_isaaclab`.
 - [unitreerobotics/G1_Dex3_ToastedBread_Dataset](https://huggingface.co/datasets/unitreerobotics/G1_Dex3_ToastedBread_Dataset) - Official G1 + Dex3-1 bimanual manipulation dataset.
+- [borisww/g1-box-turn-sim](https://huggingface.co/datasets/borisww/g1-box-turn-sim) - Isaac Lab simulation episodes and fine-tuned X-VLA-0.9B checkpoints for Unitree G1 four-sided box rotation (`KAENZAN/g1-box-label-check`).
 
 ## Official Docs & Communities
 
 - [Unitree Documentation Center](https://support.unitree.com/) - Official SDK2, hardware, network, and firmware manuals.
 - [Unitree WebRTC vs. Jailbreak vs. EDU Guide (HumanoidHacker)](https://humanoidhacker.dev/unitree/non-edu-webrtc-guide/) - Compatibility matrix across Go2, G1, and R1 tiers with a Python WebRTC smoke test and [Go2 ROS 2 SLAM guide](https://humanoidhacker.dev/use-cases/unitree-go2-ros2-mapping/).
 - [Unitree Robotics GitHub](https://github.com/unitreerobotics) - Official open-source organization.
+- [Orboh/g1-handbook-jp](https://github.com/Orboh/g1-handbook-jp) - Japanese Obsidian Vault translation of the Unitree G1 SDK Development Guide.
 - [r/unitree](https://www.reddit.com/r/unitree/) - Unofficial community subreddit for Go2, G1, R1, H1, and Unitree hardware mods.
 - [r/UnitreeG1](https://www.reddit.com/r/UnitreeG1/) - Dedicated community subreddit for Unitree G1 developers and owners.
 
