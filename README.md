@@ -106,6 +106,7 @@ Tools for controlling Air / Basic / Pro units over Wi-Fi WebRTC (or visualizing/
 ## Official Docs & Communities
 
 - [Unitree Documentation Center](https://support.unitree.com/) - Official SDK2, hardware, network, and firmware manuals.
+- [Unitree WebRTC vs. Jailbreak vs. EDU Guide (HumanoidHacker)](https://humanoidhacker.dev/unitree/non-edu-webrtc-guide/) - Compatibility matrix across Go2, G1, and R1 tiers with a Python WebRTC smoke test and [Go2 ROS 2 SLAM guide](https://humanoidhacker.dev/use-cases/unitree-go2-ros2-mapping/).
 - [Unitree Robotics GitHub](https://github.com/unitreerobotics) - Official open-source organization.
 - [r/unitree](https://www.reddit.com/r/unitree/) - Unofficial community subreddit for Go2, G1, R1, H1, and Unitree hardware mods.
 - [r/UnitreeG1](https://www.reddit.com/r/UnitreeG1/) - Dedicated community subreddit for Unitree G1 developers and owners.
